@@ -116,7 +116,7 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 - **Status:** 🛠️ In active development (phased build)
 - **Links:** [Live demo](#) · [Repo](#) · [Case study](#) -->
 
-### [Smart Traffic Management](#) · *AI *
+### [Smart Traffic Management](#) · AI
 > An AI-driven traffic control system tested in a live simulation.
 - **Stack:** Python · Pygame · Flask · scikit-learn · SQLite · ZeroMQ · Matplotlib
 - **Highlights:** Random Forest + Isolation Forest anomaly detection · origin-destination demand modelling · A/B test harness · web dashboard and Flutter app scaffold
@@ -152,12 +152,6 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 ---
 
 ## 🌍 Open Source & Contributions
-
-<div align="center">
-
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Calebgesami&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph)](https://github.com/Calebgesami)
-
-</div>
 
 ### 🏅 Contribution highlights
 
