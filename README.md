@@ -239,18 +239,18 @@ Through [3PM LABS](https://3pmlabs.com) I take on client work:
 
 ---
 
-## 📫 Contact
+## Contact
 
 - **Email:** [calebgesami@gmail.com](mailto:calebgesami@gmail.com) — best for opportunities
 - **LinkedIn:** [linkedin.com/in/Calebgesami](https://linkedin.com/in/Calebgesami)
 - **Twitter/X:** [@Bueno254](https://twitter.com/Bueno254)
-- **Company:** [3pmlabs.com](https://3pmlabs.com)
+- **Company:** [3pmlabs.com](https://3pmlabs.netlify.app)
 
 ---
 
 <div align="center">
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Calebgesami&show_icons=true&theme=dark&count_private=true&hide_border=true&include_all_commits=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Calebgesami&layout=compact&theme=dark&hide_border=true&langs_count=8)
