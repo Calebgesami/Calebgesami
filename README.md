@@ -16,7 +16,7 @@
 </div>
 
 <details open>
-<summary><b>📑 Table of contents</b></summary>
+<summary><b> Table of contents</b></summary>
 
 - [Quick Summary](#-quick-summary)
 - [What I Do](#-what-i-do-and-what-that-means-for-you)
@@ -33,7 +33,7 @@
 
 </details>
 
-## 👋 Quick Summary
+## Quick Summary
 
 I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmlabs.netlify.app)**, where I architect and ship SaaS platforms, AI-powered systems, and web applications for clients and first-party products. I work across the stack — Python/FastAPI/Django on the back end, React/TypeScript on the front end, PostgreSQL/MongoDB for data, Docker for delivery.
 
@@ -41,7 +41,7 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 
 ---
 
-## 🎯 What I Do (and what that means for you)
+##  What I Do (and what that means for you)
 
 | If you need… | I bring… |
 |---|---|
@@ -52,7 +52,7 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -91,7 +91,7 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 
 ---
 
-## 🚀 Featured Work
+##  Featured Work
 
 <!-- TODO: Replace each `#` link with the real repo / live demo URL. Delete any project you can't link or demo. -->
 
@@ -113,7 +113,7 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 > Scans AI-generated ("vibe-coded") projects for security flaws before they ship.
 - **Stack:** FastAPI · React · TypeScript · Tailwind · SQLAlchemy · Celery · Redis
 - **Highlights:** Scan from a GitHub URL or ZIP · scored reports mapped to CWE, CVSS and OWASP · LLM analysis pass on top of static checks
-- **Status:** 🛠️ In active development (phased build)
+- **Status:**  In active development (phased build)
 - **Links:** [Live demo](#) · [Repo](#) · [Case study](#) -->
 
 ### [Smart Traffic Management](#) · AI
@@ -133,14 +133,14 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 > One platform for smallholder farmers: credit, savings, cold storage, freight and warehouse receipts, reachable by USSD or app.
 - **Stack:** Next.js · Africa's Talking (USSD/SMS) · M-Pesa Daraja
 - **Highlights:** Unifies seven agri-value-chain ideas into one product · works on feature phones via USSD
-- **Status:** 📐 Design and planning stage
+- **Status:**  Design and planning stage
 <!--- **Links:** [Repo](#) · [Pitch](#)-->
 
-> 📂 More projects on my [repositories page](https://github.com/Calebgesami?tab=repositories).
+>  More projects on my [repositories page](https://github.com/Calebgesami?tab=repositories).
 
 ---
 
-## 💼 Experience & Timeline
+##  Experience & Timeline
 
 <!-- TODO: Fill in real dates. Recruiters scan for continuity and seniority. -->
 
@@ -151,9 +151,9 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 
 ---
 
-## 🌍 Open Source & Contributions
+##  Open Source & Contributions
 
-### 🏅 Contribution highlights
+###  Contribution highlights
 
 | Area | Where it shows up |
 |---|---|
@@ -163,7 +163,7 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 | **Code reviews** | [PRs I've reviewed](https://github.com/pulls?q=is%3Apr+reviewed-by%3ACalebgesami+-author%3ACalebgesami) |
 | **Hackathons** | Building and shipping under time pressure — see projects above |
 
-### 🔀 Open source contributions
+###  Open source contributions
 
 <!-- TODO: Add real PRs. A few merged PRs to known projects are worth more than any badge. -->
 <!--
@@ -173,14 +173,14 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 | [org/project](https://github.com/org/project) | Short description of the fix or feature | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
 | [org/project](https://github.com/org/project) | Docs / tests / bug report | ![Merged](https://img.shields.io/badge/-Merged-8957e5?style=flat-square) |  -->
 
-### 🕒 Recent GitHub activity
+###  Recent GitHub activity
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
 
 
-### 🤝 Contributing to my projects
+###  Contributing to my projects
 
 Contributions are welcome on my public repos:
 
@@ -191,7 +191,7 @@ Contributions are welcome on my public repos:
 
 
 
-## 📖 How I Work
+##  How I Work
 
 - **Ship small, ship often.** I prefer working software over perfect specs.
 - **Own the outcome.** As a founder, I've learned to see problems through from customer feedback to deployed fix.
@@ -200,14 +200,13 @@ Contributions are welcome on my public repos:
 
 ---
 
-## 🔭 Currently
+##  Currently
 
-- 🔨 Building products at **3PM LABS**
-- 🎓 Studying computer science
-- 🌱 Going deeper on: AI system integration, system design, production reliability
-- 💬 Ask me about: FastAPI, Django, React, shipping SaaS, going from idea to deployed product
-- ⚡ Fun fact: <!-- TODO: add something human -->
-
+-  Building products at **3PM LABS**
+-  Studying computer science
+-  Going deeper on: AI system integration, system design, production reliability
+-  Ask me about: FastAPI, Django, React, shipping SaaS, going from idea to deployed product
+-  Fun fact: "The better the model ,the complex the Spagheti code"
 ---
 
 ## 💡 Work With Me
