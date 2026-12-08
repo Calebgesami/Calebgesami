@@ -146,9 +146,15 @@ I'm a computer science practitioner and co-founder of **[3PM LABS](https://3pmla
 
 - **Co-founder · 3PM LABS** — *[2024] – Present*
   Architecting and shipping SaaS platforms, AI systems, and client web apps. Responsible for end-to-end delivery across back end, front end, and infrastructure.
+
+- **NOC Engineer Intern · Nadra Fiber** — *[3 months]*
+  Worked as a NOC engineer, gaining hands-on exposure to fiber network operations, monitoring, and technical support workflows.
+
+- **Intern · Winsnet Technologies** — *[2 months]*
+  Assisted with networking and IT infrastructure tasks, supporting day-to-day technical operations.
+
 - **Computer Science Student** — *[2023] – Present*
   Coursework in algorithms, systems, and software engineering, applied directly to product work.
-
 ---
 
 ##  Open Source & Contributions
